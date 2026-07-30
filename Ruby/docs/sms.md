@@ -65,7 +65,7 @@ Before invoking your redirect, please replace `[YOUR APP ID]` and `[YOUR APP SEC
 ![Authorize](https://raw.github.com/Openovate/rest-docs/master/sms/assets/user.jpg)
 ====
 
-Once the user gives permission, Globe will redirect the user to your Redirect URI with a `code` parameter appended to the end of it. This is how we recieve the code to continue the authentication process. *Figure RUBY.SMS.8* shows how this redirect will look like given that we set our redirect URI to `http://www.example.com/callback` in our app create form in *Figure RUBY.SMS.3*.
+Once the user gives permission, Globe will redirect the user to your Redirect URI with a `code` parameter appended to the end of it. This is how we receive the code to continue the authentication process. *Figure RUBY.SMS.8* shows how this redirect will look like given that we set our redirect URI to `http://www.example.com/callback` in our app create form in *Figure RUBY.SMS.3*.
 
     **Important:** It is also possible that a user can give permissions to your app using just their 
     phone via SMS. Globe will call (not a phone call) your redirect URI with `access_token` and 
